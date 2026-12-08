@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2>School Registration Form</h2>
+    <form action="/students" method="post">
+        <h3>Personal Information:</h3>
+        <div class="personalInfoContainer">
+            <label for="name">Student's Name:</label>
+            <input id="name" type="text" name="studentName">
+
+            <label for="address">Permanent Address:</label>
+            <input id="address" type="text" name="permanentAddress">
+
+            <label for="age">Age:</label>
+            <input id="age" type="text" name="studentAge">
+
+            <label for="email">Email:</label>
+            <input id="email" type="email" name="email">
+
+            <label for="snumber">Number</label>
+            <input id="snumber" type="text" name="studentNumber">
+
+            <label for="male">Gender:</label>
+
+            <label for="male">Male:</label>
+            <input id="male" type="radio" name="sex" value="male">
+
+            <label for="female">Female:</label>
+            <input id="female" type="radio" name="sex" value="female">
+
+            <label for="other">Other:</label>
+            <input id="other" type="radio" name="sex" value="other">
+        </div>
+
+        <h3>Gaurdian Information:</h3>
+
+            <div class="gaurdianInfoContainer">
+                <label for="father">Father's Name:</label>
+                <input id="father" type="text" name="fatherName">
+
+                <label for="foccupation">Occupation:</label>
+                <input id="foccupation" type="text" name="fOccupation">
+
+                <label for="mother">Mother's Name:</label>
+                <input id="mother" type="text" name="motherName">
+
+                <label for="moccupation">Occupation</label>
+                <input id="moccupation" type="text" name="mOccupation">
+
+                <label for="gnumber">Number</label>
+                <input id="gnumber" type="text" name="gaurdianNumber">
+            </div>
+            <input type="submit" value="click here to save" class="btn">
+    </form>
+</body>
+
+</html>
